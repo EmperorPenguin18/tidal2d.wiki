@@ -1,1 +1,3 @@
-sd
+Events and actions are the main way anything happens in your game. This system is inspired by GameMaker Studio, as that is the commercial engine I'm the most familiar with.
+
+Events are the cause, and actions are the effect. An object can have many events, and each event can trigger many actions. The formatting of the JSON within an object is pretty confusing, so just go look at the example. The goal for the future is to have an editor that will generate this stuff automatically.
