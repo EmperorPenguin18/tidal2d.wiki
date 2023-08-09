@@ -1,5 +1,5 @@
 Useful links:  
-https://wiki.libsdl.org/APIByCategory  
+https://wiki.libsdl.org/SDL2/CategoryAPI  
 https://chipmunk-physics.net/release/ChipmunkLatest-Docs/  
 https://github.com/nothings/stb  
 https://github.com/memononen/nanosvg  
